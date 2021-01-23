@@ -3,19 +3,19 @@
 == Python 3 ==
 The basic data types in python are
 
-* String
-* Numbers
+=== String ===
+=== Numbers === 
    * `int`
    * `float`
    * `complex`
-* Sequences
+=== Sequences ===
    * `list`
    * `tuple`
    * `range`
-* Dictionary
-* Boolean
+=== Dictionary === 
+=== Boolean === 
    * `bool`
-* Binary
+=== Binary ===
    * `bytes`
    * `bytearray`
    * `memoryview`
