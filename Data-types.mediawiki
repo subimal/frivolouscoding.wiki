@@ -1,0 +1,24 @@
+= Data types =
+
+== Python 3 ==
+The basic data types in python are
+
+* String
+* Numbers
+   * `int`
+   * `float`
+   * `complex`
+* Sequences
+   * `list`
+   * `tuple`
+   * `range`
+* Dictionary
+* Boolean
+   * `bool`
+* Binary
+   * `bytes`
+   * `bytearray`
+   * `memoryview`
+
+See the [https://github.com/subimal/frivolouscoding/blob/main/DataTypes/Datatypes.py code]
+
