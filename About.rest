@@ -1,0 +1,35 @@
+About
+*****
+Here is a collection of codes in the languages as I learn. Most of it would be trivia. I hope that it will serve as a reference for people like me (the amateur coder). 
+
+
+Languages 
+*********
+
+* Python
+* C
+* C++
+* Fortran
+
+
+Basics
+*******
+
+1. Data types
+2. Conditions
+3. Loops
+4. Arrays
+
+Coding Tasks
+************
+
+1. Strings
+    1. Hello World
+
+2. Numbers
+    1. Even and odd numbers
+    2. Fibonacii
+
+3. Input and output
+    1. Read a character
+    2. Read a string
