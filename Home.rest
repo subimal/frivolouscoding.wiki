@@ -1,0 +1,6 @@
+Welcome to the frivolouscoding wiki!
+
+.. toctree::
+   :caption: Table of contents
+
+
